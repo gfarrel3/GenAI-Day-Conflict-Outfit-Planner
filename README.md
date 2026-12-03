@@ -1,5 +1,7 @@
 # Day-Conflict Outfit Planner
 
+**Submitted prototype:** the checkpoint (Prototype Revision) version, unchanged for the final project.
+
 A web app prototype that turns tomorrow's schedule and forecast into one practical outfit plan, including what to bring, swap, or layer when events have conflicting dress requirements.
 
 **Intended user:** Grad students and early-career professionals whose day mixes hands-on settings (workshop, lab, fabrication) with professional ones (interviews, sponsor calls, career fairs) and who cannot go home to change.
@@ -12,7 +14,10 @@ A web app prototype that turns tomorrow's schedule and forecast into one practic
 | Demo video (Google Drive) | https://drive.google.com/file/d/1z6ZRmmN_oe735w_U6YhNbpCJXuMmnDi8/view?usp=sharing (view access granted to Emelia Hughes and Samuel Huang) |
 | Prototype code and assets | This repository (`artifacts/`, `lib/`, `scripts/`) |
 | Revision documentation: peer feedback, tests, risk response | [`revision.md`](./revision.md) |
+| Final PRD | [`prd-final.md`](./prd-final.md) |
+| Implementation and ethics write-up | [`implementation-ethics.md`](./implementation-ethics.md) |
 | AI-use disclosure | [`ai-use-disclosure.md`](./ai-use-disclosure.md) |
+| Individual slide | One slide in the shared class deck (Final Project) |
 
 ## Try the prototype
 
